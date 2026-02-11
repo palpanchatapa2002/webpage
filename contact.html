@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Panchatapa Pal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <canvas id="bg-canvas"></canvas>
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="cv.html">RESUME</a>
+        <a href="contact.html">CONTACT</a>
+    </nav>
+
+    <div class="container">
+        <div class="content-area" style="grid-column: 1 / -1; max-width: 600px; margin: 0 auto; text-align: center;">
+            <h1>Contact</h1>
+            <p class="bio-text">
+                <strong>Email:</strong> <a href="mailto:panchatapa21@iiserb.ac.in"
+                    style="color: var(--accent-glow);">panchatapa21@iiserb.ac.in</a>, <a
+                    href="mailto:palpanchatapa2002@gmail.com"
+                    style="color: var(--accent-glow);">palpanchatapa2002@gmail.com</a><br>
+                <strong>Address:</strong> IISER Bhopal, Madhya Pradesh, 462066
+            </p>
+            <p class="bio-text">Looking forward to hearing from you!</p>
+
+            <form action="https://formsubmit.co/palpanchatapa2002@gmail.com" method="POST">
+                <label>First Name*</label>
+                <input type="text" name="first_name" required>
+
+                <label>Last Name*</label>
+                <input type="text" name="last_name" required>
+
+                <label>Email*</label>
+                <input type="email" name="email" required>
+
+                <label>Subject</label>
+                <input type="text" name="subject">
+
+                <label>Message</label>
+                <textarea name="message" rows="5"></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </div>
+    <script src="background.js"></script>
+</body>
+
+</html>
