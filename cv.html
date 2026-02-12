@@ -6,6 +6,32 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Resume | Panchatapa Pal</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        /* Ensuring the table matches the requested clean format */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            color: var(--text-color);
+        }
+
+        th,
+        td {
+            border: 1px solid #444;
+            padding: 12px;
+            text-align: left;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid #444;
+            margin: 30px 0;
+        }
+
+        .cv-header p {
+            margin: 5px 0;
+        }
+    </style>
 </head>
 
 <body>
@@ -18,81 +44,134 @@
     </nav>
 
     <div class="container">
-        <div class="content-area" style="grid-column: 1 / -1; max-width: 800px; margin: 0 auto;">
-            <h1 style="font-size: 3rem; margin-bottom: 40px;">Academic Journey</h1>
+        <div class="content-area" style="grid-column: 1 / -1; max-width: 800px; margin: 0 auto; line-height: 1.6;">
 
-            <!-- Education -->
-            <div class="timeline-item">
-                <p style="font-family: 'Fira Code', monospace; color: var(--accent-glow); margin-bottom: 5px;">2021 —
-                    Present</p>
-                <h4 style="font-size: 1.5rem; margin: 0 0 10px 0;">BS-MS Dual Degree | IISER Bhopal</h4>
-                <p class="bio-text">Natural Sciences (Chemistry Major) - 5th Year Undergraduate. CGPA: 7.39/10</p>
+            <div class="cv-header">
+                <h1 style="font-size: 3rem; margin-bottom: 10px;">Panchatapa Pal</h1>
+                <p><strong>Email</strong>: <a href="mailto:panchatapa21@iiserb.ac.in">panchatapa21@iiserb.ac.in</a>, <a
+                        href="mailto:palpanchatapa2002@gmail.com">palpanchatapa2002@gmail.com</a></p>
+                <p><strong>Phone</strong>: +91 6033236067</p>
+                <p><strong>LinkedIn</strong>: <a href="#">Linkedin Profile</a></p>
+                <p><strong>Location</strong>: Bhopal, Madhya Pradesh, 462066</p>
+                <p><strong>Program</strong>: BS-MS Dual Degree, Natural Sciences (Chemistry Major) – 5th Year
+                    Undergraduate</p>
+                <p><strong>Institution</strong>: Indian Institute of Science Education and Research (IISER) Bhopal</p>
             </div>
 
-            <div class="timeline-item" style="margin-top: 40px;">
-                <p style="font-family: 'Fira Code', monospace; color: var(--accent-glow); margin-bottom: 5px;">2021</p>
-                <h4 style="font-size: 1.5rem; margin: 0 0 10px 0;">Intermediate/+2 | Teliamura Higher Secondary School
-                    (TBSE)</h4>
-                <p class="bio-text">Percentage: 96.4%</p>
-            </div>
+            <hr>
 
-            <div class="timeline-item" style="margin-top: 40px;">
-                <p style="font-family: 'Fira Code', monospace; color: var(--accent-glow); margin-bottom: 5px;">2019</p>
-                <h4 style="font-size: 1.5rem; margin: 0 0 10px 0;">Matriculation | Teliamura Higher Secondary School
-                    (TBSE)</h4>
-                <p class="bio-text">Percentage: 93.2%</p>
-            </div>
+            <h2 style="font-family: 'Playfair Display', serif;">Summary & Research Interests</h2>
+            <p class="bio-text">
+                I am a Chemistry major student at IISER Bhopal, currently pursuing my master’s thesis under the guidance
+                of Dr. Rati Sharma, focusing on stress studies in <i>Caenorhabditis elegans</i>. I have developed strong
+                laboratory skills in chemistry and molecular biology, with experience in experimental design,
+                biochemical assays, and data interpretation. I am gaining experience in the theoretical and
+                computational aspects of biophysics, and I am eager to contribute my interdisciplinary training to the
+                field of pharmaceutical research and development.
+            </p>
 
-            <h3 style="margin-top: 60px; font-family: 'Playfair Display', serif; font-size: 2rem;">Internships &
-                Research Experience</h3>
+            <hr>
 
-            <div class="timeline-item" style="margin-top: 20px;">
-                <p style="font-family: 'Fira Code', monospace; color: var(--accent-glow); margin-bottom: 5px;">May 2024
-                    - July 2024</p>
-                <h4 style="font-size: 1.5rem; margin: 0 0 10px 0;">Summer Intern | IISER Bhopal</h4>
-                <p class="bio-text"><strong>Project Topic:</strong> Stress Studies of C. elegans.<br>
-                    <strong>Guide:</strong> Dr. Rati Sharma (Assistant Professor, Department of Chemistry)
-                </p>
-            </div>
+            <h2 style="font-family: 'Playfair Display', serif;">Education</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Qualification</th>
+                        <th>Institute</th>
+                        <th>Year</th>
+                        <th>Result</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>BS-MS</td>
+                        <td>IISER Bhopal</td>
+                        <td>2021–Present</td>
+                        <td>7.39/10</td>
+                    </tr>
+                    <tr>
+                        <td>Intermediate / +2</td>
+                        <td>Teliamura Higher Secondary School (TBSE)</td>
+                        <td>2021</td>
+                        <td>96.4%</td>
+                    </tr>
+                    <tr>
+                        <td>Matriculation</td>
+                        <td>Teliamura Higher Secondary School (TBSE)</td>
+                        <td>2019</td>
+                        <td>93.2%</td>
+                    </tr>
+                </tbody>
+            </table>
 
-            <div class="timeline-item" style="margin-top: 40px;">
-                <p style="font-family: 'Fira Code', monospace; color: var(--accent-glow); margin-bottom: 5px;">May 2023
-                    - July 2023</p>
-                <h4 style="font-size: 1.5rem; margin: 0 0 10px 0;">Summer Intern | IISER Mohali</h4>
-                <p class="bio-text">Worked on the structure, properties, and synthesis of <strong>Bent Core Liquid
-                        Crystals</strong>.
-                    Gained experience in NMR spectroscopy, rotary evaporation, column chromatography, and extraction
-                    methods.<br>
-                    <strong>Guide:</strong> Dr. Santanu Kumar Pal (Professor, Department of Chemical Sciences)
-                </p>
-            </div>
+            <hr>
 
-            <h3 style="margin-top: 60px; font-family: 'Playfair Display', serif; font-size: 2rem;">Academic Achievements
-            </h3>
-            <ul class="bio-text" style="color: var(--text-color); margin-top: 10px; line-height: 1.6;">
-                <li>INSPIRE Fellowship | IISERB Department of Science and Technology, Govt. of India.</li>
+            <h2 style="font-family: 'Playfair Display', serif;">Academic Achievements</h2>
+            <ul class="bio-text">
+                <li><strong>INSPIRE Fellowship</strong> – Department of Science and Technology, Govt. of India.</li>
             </ul>
 
-            <h3 style="margin-top: 60px; font-family: 'Playfair Display', serif; font-size: 2rem;">Skills</h3>
-            <ul class="bio-text" style="color: var(--text-color); margin-top: 10px; line-height: 1.6;">
-                <li><strong>Laboratory Skills:</strong> Fluorescence microscopy, Chromatography (Column and Thin Layer),
+            <hr>
+
+            <h2 style="font-family: 'Playfair Display', serif;">Internships & Research Experience</h2>
+
+            <h3 style="margin-bottom: 5px;">Summer Intern | IISER Bhopal</h3>
+            <p style="margin-top: 0; color: var(--accent-glow); font-family: 'Fira Code', monospace;">May 2024 – July
+                2024</p>
+            <p><strong>Project Topic</strong>: Stress Studies of <i>C. elegans</i>.<br>
+                <strong>Guide</strong>: Dr. Rati Sharma (Assistant Professor, Department of Chemistry)
+            </p>
+
+            <h3 style="margin-bottom: 5px; margin-top: 30px;">Summer Intern | IISER Mohali</h3>
+            <p style="margin-top: 0; color: var(--accent-glow); font-family: 'Fira Code', monospace;">May 2023 – July
+                2023</p>
+            <p><strong>Project Topic</strong>: Worked on the structure, properties, and synthesis of <strong>Bent Core
+                    Liquid Crystals</strong>.<br>
+                <strong>Guide</strong>: Dr. Santanu Kumar Pal (Professor, Department of Chemical Sciences)<br>
+                Gained experience in NMR spectroscopy, rotary evaporation (Rota), column chromatography, and extraction
+                methods.
+            </p>
+
+            <hr>
+
+            <h2 style="font-family: 'Playfair Display', serif;">Skill Sets</h2>
+            <ul class="bio-text">
+                <li><strong>Laboratory Skills</strong>: Fluorescence microscopy, Chromatography (Column and Thin Layer),
                     NMR Spectroscopy, Infrared Spectroscopy, X-ray Diffraction, Extraction techniques, Molecular Biology
                     Laboratory skills.</li>
-                <li><strong>Programming Skills:</strong> Python (Basics), LaTeX, Mathematica.</li>
-                <li><strong>Softwares:</strong> MS Office, Chemdraw, PyMOL, Canva.</li>
-                <li><strong>Editing:</strong> Video Editing (basics), Adobe Photoshop, Adobe Illustrator.</li>
-                <li><strong>Drawing and Painting:</strong> Completed 5th year.</li>
+                <li><strong>Programming</strong>: Python (Basics), LaTeX, Mathematica, C (Basics).</li>
+                <li><strong>Scientific Software</strong>: Chemdraw, PyMOL, MS Office.</li>
+                <li><strong>Editing & Design</strong>: Adobe Photoshop, Adobe Illustrator, Video Editing (basics),
+                    Canva.</li>
+                <li><strong>Fine Arts</strong>: Completed 5th year in Drawing and Painting.</li>
             </ul>
 
-            <h3 style="margin-top: 60px; font-family: 'Playfair Display', serif; font-size: 2rem;">Extra Curricular
-                Activities</h3>
-            <ul class="bio-text" style="color: var(--text-color); margin-top: 10px; line-height: 1.6;">
-                <li>Trained in Classical Indian, Rabindra Sangeet, Bhakti Geet Vocal Genres.</li>
-                <li>Completed Introduction to Programming (ECS102) in C language from IISER Bhopal.</li>
-                <li>Peer counsellor at Counselling Cell, IISER Bhopal.</li>
-                <li>Student Mentor of 2023 & 2022 Batch at IISER Bhopal.</li>
-                <li>Participated at the Career Development and Soft Skills workshop at IISER BHOPAL in 2025.</li>
+            <hr>
+
+            <h2 style="font-family: 'Playfair Display', serif;">Selected Courses Taken</h2>
+            <h4 style="margin-bottom: 5px;">Chemistry</h4>
+            <p style="font-size: 0.9rem; margin-top: 0;">Symmetry and Group Theory, Organic Chemistry I & II, Physical
+                Chemistry of Solutions, Quantum Chemistry, Statistical Mechanics, Systems Biology, Molecular
+                Spectroscopy, Electrochemistry, etc.</p>
+
+            <h4 style="margin-bottom: 5px;">Biology</h4>
+            <p style="font-size: 0.9rem; margin-top: 0;">Biomolecules, Fundamentals of Cell Biology, Basic Genetics,
+                Diversity of Life I & II, Biology Laboratory I & II.</p>
+
+            <hr>
+
+            <h2 style="font-family: 'Playfair Display', serif;">Extra Curricular Activities</h2>
+            <ul class="bio-text">
+                <li><strong>Vocal Music</strong>: Trained in Classical Indian, Rabindra Sangeet, and Bhakti Geet genres.
+                </li>
+                <li><strong>Mentorship</strong>: Student Mentor of 2022 & 2023 Batch at IISER Bhopal.</li>
+                <li><strong>Counseling</strong>: Peer counsellor at Counselling Cell, IISER Bhopal.</li>
+                <li><strong>Workshops</strong>: Participated in Career Development and Soft Skills workshop at IISER
+                    Bhopal (2025).</li>
             </ul>
+
+            <p style="margin-top: 60px; font-style: italic; font-size: 0.8rem; text-align: right;">Last updated: Oct
+                2025</p>
         </div>
     </div>
 
